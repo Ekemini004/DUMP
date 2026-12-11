@@ -1,0 +1,16 @@
+so my idea about a bike is like this normally when i turn on a bike or car i press  start and the state would switch to on ust like my ac when the state u on on just like a car; unducator loght comes on tuns green and a welome or openign sound is made  then the car or bike now lke virates small then you thrttole idk what throttle is i sha know something should happen before you like move hich is accelerate yes u trmed it s throttle then throttle is caled when its on when hrottleis called move spassed as a oarmeetre that would be a strin g liske oress the padd to mov thats the reaso for the moe parametr ist simulates that  then hen move is apssed and it says move it calles gear 1 and thne in ear 1 speed is inemented by 1 once sped passes 20 in throttle gear 2 is called ot like it wotches gear do you get. but iside ear 2 speed ois incremeted by 2 like speed+=2
+
+
+
+
+
+1. Press start: the state switches to on.
+2. When on: the indicator light is green, a welcome sound plays, and the bike vibrates slightly.
+3. Throttle is only meaningful when the bike is on.
+4. Throttle takes a move parameter (a String, like "press the pedal"), which simulates pressing it.
+5. When move is passed, gear 1 is called.
+6. In gear 1, speed goes up by 1 each press.
+7. Once speed passes 20, gear 2 takes over.
+8. In gear 2, speed goes up by 2 each press.
+
+

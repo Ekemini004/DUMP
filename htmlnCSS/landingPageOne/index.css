@@ -1,0 +1,458 @@
+
+/* ============================= */
+/* GENERAL */
+/* ============================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #fdfdfb;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+button {
+    font-family: Arial, sans-serif;
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ============================= */
+/* HEADER AND NAVIGATION */
+/* ============================= */
+
+.top {
+    background-image: url("https://res.cloudinary.com/sekgzzwc/image/upload/v1795038203/6ab9da927e32879b459b16c8_2c48c5b30809f92c4a160df25cfb3487_hero-finetics.avif");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+}
+
+nav {
+    padding: 24px 4%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-icon {
+    width: 48px;
+    height: 48px;
+    border: 3px solid white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 24px;
+    flex-shrink: 0;
+}
+
+.logo h2 {
+    font-weight: 500;
+    font-size: 32px;
+}
+
+nav ul {
+    display: flex;
+    gap: 5vw;
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+#hero-btn {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 16px 30px;
+    font-size: 16px;
+}
+
+
+/* ============================= */
+/* HERO SECTION */
+/* ============================= */
+
+.hero {
+    padding: 80px 4% 48px;
+}
+
+.hero h1 {
+    font-size: 60px;
+    font-weight: 400;
+    line-height: 1.2;
+    margin-bottom: 160px;
+}
+
+.hero-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+.clients {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.avatars {
+    display: flex;
+}
+
+.avatars img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: grey;
+    object-fit: cover;
+}
+
+.clients p {
+    background-color: grey;
+    padding: 16px 28px;
+    border-radius: 50px;
+    font-size: 18px;
+}
+
+.hero-right {
+    width: 40%;
+}
+
+.hero-right p {
+    font-size: 18px;
+    line-height: 1.5;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+#get-started {
+    background-color: white;
+    color: black;
+    border: none;
+    border-radius: 50px;
+    padding: 18px 30px;
+}
+
+#explore {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 50px;
+    padding: 18px 30px;
+}
+
+
+/* ============================= */
+/* GENERAL SECTION HEADERS */
+/* ============================= */
+
+.label {
+    font-size: 16px;
+    color: grey;
+    margin-bottom: 10px;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+.section-header h2 {
+    font-size: 56px;
+    font-weight: 400;
+    color: #222;
+    line-height: 1.1;
+}
+
+
+/* ============================= */
+/* ABOUT SECTION */
+/* ============================= */
+
+.about {
+    padding: 60px 4% 48px;
+    color: #222;
+}
+
+.about-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+.about-top h2 {
+    width: 60%;
+    font-size: 35px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.about-top p {
+    width: 30%;
+    font-size: 15px;
+    line-height: 1.5;
+    color: grey;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    width: 100%;
+    height: 700px;
+    object-fit: cover;
+    border-radius: 24px;
+    background-color: grey;
+}
+
+.stats {
+    position: absolute;
+    bottom: 32px;
+    left: 32px;
+    display: flex;
+    gap: 20px;
+}
+
+.stat {
+    width: 220px;
+    height: 240px;
+    padding: 24px;
+    background-color: rgba(128, 128, 128, 0.7);
+    border-radius: 16px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.stat h3 {
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.stat p {
+    font-size: 24px;
+}
+
+
+/* ============================= */
+/* LOGOS */
+/* ============================= */
+
+.logos {
+    padding: 100px 4%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+.logos img {
+    width: 100%;
+    max-width: 140px;
+}
+
+
+/* ============================= */
+/* SERVICES */
+/* ============================= */
+
+.services {
+    padding: 48px 4%;
+    color: #222;
+}
+
+.services-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 64px;
+}
+
+.services-top h2 {
+    width: 70%;
+    font-size: 42px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+.dark-btn {
+    background-color: #222;
+    color: white;
+    border: none;
+    border-radius: 50px;
+    padding: 18px 30px;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.service-cards {
+    display: flex;
+    gap: 24px;
+}
+
+.service-card {
+    flex: 1;
+    min-width: 0;
+    position: relative;
+}
+
+.service-card img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 24px;
+}
+
+
+/* ============================= */
+/* WHY CHOOSE US */
+/* ============================= */
+
+.why {
+    padding: 80px 4% 48px;
+    color: #222;
+}
+
+.why-grid {
+    display: flex;
+    gap: 24px;
+}
+
+.why-image {
+    width: 50%;
+}
+
+.why-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    background-color: grey;
+}
+
+.why-cards {
+    width: 50%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.why-card {
+    width: calc(50% - 12px);
+    min-height: 350px;
+    padding: 32px;
+    background-color: #f2f2f2;
+    border-radius: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.icon {
+    width: 64px;
+    height: 64px;
+    border: 1px solid grey;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: grey;
+}
+
+.why-card h3 {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.3;
+}
+
+
+/* ============================= */
+/* CASE STUDIES */
+/* ============================= */
+
+.case-study {
+    padding: 80px 4% 48px;
+    color: #222;
+}
+
+.case-row {
+    display: flex;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.big {
+    flex: 5;
+    min-width: 0;
+}
+
+.small {
+    flex: 3;
+    min-width: 0;
+}
+
+.case-image img {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    border-radius: 24px;
+    background-color: grey;
+}
+
+.case-card {
+    min-height: 450px;
+    padding: 40px;
+    background-color: black;
+    border-radius: 24px;
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+}
+
+.case-text p {
+    color: white;
+    font-size: 18px;
+    margin-bottom: 24px;
+}
+
+.case-text h3 {
+    color: #a8d4ff;
+    font-size: 44px;
+    font-weight: 400;
+    line-height: 1.2;
+}

@@ -1,0 +1,48 @@
+
+        WE TEST WITH VALUES TO ENSURE OR MAKE SURE THAT OUR LOGIC PERFORMS AS EXPECTED.
+        You're testing whether the PROCESSING logic produces the expected output when given a particular input.
+        YOU ARE BOT TETSING THAT THEY CAN PPUT MONEY INSDE AND REMOVE YOURE NOT TESTING THE MACHINE WORKS YOURE TESTMG THE QUAIRTY OF YOUR OTUOT IN THAT THAT OUTOUT IS WHAT YU WANT IT TO BE AS YOUR LOGIC DECIDES; ACCPRDIG TO YOUR LOGIC. 
+
+Here is everything we covered, in your WHAT / WHY / WHEN / STATE format.
+
+**WHAT**
+- A test is a situation plus the answer your scene says should happen, written **before** the code exists.
+- `expected` comes from your picture of the scene. `actual` is what your code returns when the test runs.
+- A test can't see inside your code. It hands something in and looks at what comes out, so it only checks input and output.
+- A decision (an `if`) is tested through the inputs you pick. You need at least one test for each path.
+- Your cinema method receives the person and the day and returns a price. The scanner or the question to the customer is a separate part.
+
+**WHY**
+- To write the expected answer, you have to picture what should happen. So the test makes you think first, and that is the habit you're rebuilding.
+- Writing the test also forces you to decide the method's name, what it receives and what it returns, before any code exists.
+- Each test is one moment of your imagined scene, written down. Imagining and TDD are the same thinking.
+
+**WHEN**
+- You use it on every small program. You write one test, run it so it fails (red), write just enough code to make it pass (green), then write the next test.
+- To find more tests, ask three things: what's the normal case, what's the smallest or most extreme case (zero, empty, exactly at the limit), and what shouldn't be allowed (you decide, and the test records it).
+
+**STATE**
+- Before: a blank editor and "where do I start?"
+- After a test: a decided name, inputs, output and expected answer, and a clear first thing to build.
+- After it passes: one small behaviour that works and is proven.
+
+Now check yourself by explaining it back. Write short answers on paper, in your own words:
+
+1. A friend asks, "what is a test?" What do you tell her, and where does the expected answer come from?
+2. Your pricing method has one `if` (Tuesday or not). Which tests prove it works, and why do you need more than one?
+3. Why does writing the test first help you think, compared with writing the code first?
+
+Send me your three answers. If any one is shaky, that one tells us what to go over again.
+
+
+Partly right. Tests check **input and output**, but the decisions in your program are tested too, through the inputs you choose.
+
+**WHAT.** A test can't see inside your code. It can only hand something in and look at what comes out. A decision (an `if`) is tested by picking inputs that send the program down each branch, and checking that the output is right for each one.
+
+**WHY it matters.** If your pricing method has a Tuesday discount, no test says "check the if." You write a Monday test and a Tuesday test. If the decision is wrong, one of them gives the wrong price. So one decision needs at least one test for each path.
+
+**On Tier 5.** You don't need it in order to keep training. TDD isn't a switch from imagining scenarios to something else. Writing a test *is* imagining a scenario: each test is one moment of your picture, written down with its expected answer. So the same thinking continues, and you're doing it on real work now. The cinema, with its test-first steps, is today's training. Tier 5 is optional later, when you want to practise whole systems.
+
+**STATE.** Before: "TDD is testing, and imagining was something separate." After: "each test is a scene moment, and each decision needs a test per path."
+
+Check yourself on the cinema. Your pricing method has one decision (Tuesday or not). Which two tests would check it, and how would their expected prices differ? Answer for an adult ticket, with the numbers worked out on paper.

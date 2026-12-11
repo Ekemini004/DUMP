@@ -1,0 +1,51 @@
+body{
+
+display: flex;
+justify-content: center;
+
+
+}
+
+.outer-cont{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+width: 50%;
+border: 1px solid red;
+
+
+
+}
+
+.inner-cont{
+
+    display: flex;
+    width: 50%;
+    gap: 10px;
+    
+
+}
+
+.outer-cont h1{
+
+    font-size: 80px;
+}
+
+button{
+
+    background-color: red;
+    width: 50%;
+    border-radius: 10px;
+
+    
+
+}
+
+
+button h3{
+
+color: aliceblue;
+
+
+}

@@ -1,0 +1,60 @@
+The program turns each date into a day number, does all the maths on those numbers, and turns the answers back into dates at the end. I'll use your date, May 3 2026, and call the second period June 1 so there's something to compare it with.
+
+Step 1: date to day number.** Add up the months before May, then add the day.
+- The months before May are January, February, March and April: 31 + 28 + 31 + 30 = 120.
+- Add the day: 120 + 3 = **123**. May 3 is day 123.
+- For June 1, the months before it add up to 120 + 31 (May) = 151, and 151 + 1 = **152**.
+
+In the program, that's a loop over the table: start a total at 0, add `daysInMonth[0]`, `daysInMonth[1]` and so on, stopping before the month that was typed. Then add the day.
+
+Step 2: the calculations, on plain numbers.**
+- Cycle length: 152 - 123 = **29**.
+- Next period start: 152 + 29 = **181**.
+- Ovulation: 123 + (29 - 14) = **138**.
+- Late safe stretch, with a 2-day margin: day 140 up to day 180.
+
+Step 3: day number back to a date.** This is the peel-off loop from before. For ovulation, day 138:
+
+| remaining | month | month length | action |
+|---|---|---|---|
+| 138 | Jan | 31 | bigger, so take away 31, leaving 107 |
+| 107 | Feb | 28 | bigger, so take away 28, leaving 79 |
+| 79 | Mar | 31 | bigger, so take away 31, leaving 48 |
+| 48 | Apr | 30 | bigger, so take away 30, leaving 18 |
+| 18 | May | 31 | not bigger, so stop |
+
+Ovulation is May 18. You can check it: May 3 + 15 days is May 18.
+
+Notice how little the program needs. You use the same table and the same peel-off loop whichever date you want, and you only touch the dates twice, going in and coming out.
+
+Two limits to handle later, as separate test lines: periods in different years, and leap years, where February has 29 days.
+
+Your turn:** use the same table to find the day number for March 10. Work it out by hand, then say what that gives you as a loop: what does the total start at, and what does it add each pass?
+
+
+Yes, 9 is the day of the next month, so day 40 is February 9. And your worry is the right one: the program has to be told how many days each month has, because it can't know that by itself.
+
+You give it a table, an array with one slot per month:
+
+```java
+int[] daysInMonth = {31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31};
+```
+
+Slot 0 is January (31 days), slot 1 is February (28), and so on. Remember that arrays start at 0, so the month number the user types is always one more than the slot number.
+
+**How the program peels off months.** Start with the day number and a month counter, then repeat:
+
+1. Look at the current month's length in the table.
+2. If your remaining days are **bigger than** that length, subtract the length and move to the next month.
+3. If they aren't, stop. What's left is the day, and the month counter is the month.
+
+**Trace day 40:**
+
+| step | remaining | month slot | compare with | action |
+|---|---|---|---|---|
+| 1 | 40 | 0 (Jan) | 31 | 40 is bigger, so take 31 away: remaining 9, move to slot 1 |
+| 2 | 9 | 1 (Feb) | 28 | 9 is not bigger, so stop |
+
+The answer is month slot 1, which is February, and day 9. That's the same loop you've been writing all week: a counter that moves forward, a condition that decides when to stop, and a value that is updated each pass.
+
+**Your turn:** trace day 100 through the same table, one row per pass. Which month and day do you land on? Watch the boundary: what happens when the remaining days equal the month's length exactly, like 31 left in January? Should that stop or keep going?

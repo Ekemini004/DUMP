@@ -1,0 +1,61 @@
+They all serve one idea: **each object keeps its own values, and changes them through its own methods.** I'll take them one at a time, using your AC code.
+
+## 1. Constructor
+
+**WHAT:** a special method that runs once, automatically, when you write `new`. Its job is to set the object's starting values.
+
+**Java vs JavaScript:**
+- **Java:** you never wrote one. The lines at the top of your class (`int temperature = 0;`, `boolean isOn = false;`) gave the starting values, and Java made an invisible constructor for you.
+- **JavaScript:** the starting values go inside `constructor() { ... }`, because JavaScript doesn't let you set them in that top-of-class style.
+
+**Analogy:** a new AC comes out of the box with the light off and the display blank. The factory did that, and the constructor is the factory step.
+
+**STATE:** right after `new AirConditioner()`, `isOn` is false and `temperature` is 0. No button has been pressed yet.
+
+## 2. Getters and setters (Java)
+
+**WHAT:**
+- A **setter** changes a field: `setTemperature(24)`.
+- A **getter** reads a field: `getTemperature()`.
+
+**WHY:** they put a doorway in front of the value. Everyone goes through the method, so you can add rules in one place later. For example, `setTemperature` could refuse anything above 30. If the field is open, any code can write `myAc.temperature = 500` directly.
+
+**Analogy:** the remote control. You press buttons and never open the AC's case to move wires. The buttons are the setters, and the display is the getter.
+
+**Honest note about your code:** your fields aren't private, and your tests read `myAc.temperature` directly, so the getters aren't doing much right now. Your setters do help in `turnOnAirConditioner`, which changes five things with five tidy calls.
+
+**STATE:** `setTemperature(24)`: the temperature is 0 before and 24 after.
+
+## 3. `this` in Java
+
+**WHAT:** it means "this object", the one whose method is running.
+
+**WHY you need it:** look at your setter.
+
+```java
+public void setTemperature(int temperature){
+    this.temperature = temperature;
+}
+```
+
+There are two things called `temperature` here. The plain one on the right is the parameter that was handed in, and `this.temperature` on the left is the AC's field. Without `this.`, Java would take both as the parameter, and the field would never change.
+
+**When it's needed:** only when a parameter and a field share a name. Elsewhere you could write `isOn = true`, and Java finds the field itself.
+
+## 4. `this` in JavaScript
+
+**WHAT:** the same meaning, "this object".
+
+**The difference:** in JavaScript you must write it **every time** you use a field or call another method of the same object, for example `this.isOn = true` and `this.setSound(true)`. JavaScript doesn't look inside the object automatically.
+
+**Why:** if you wrote `isOn = true` there, JavaScript would hunt for a plain variable named `isOn`, find none, and your AC would never change.
+
+**Quick comparison**
+
+| | Java | JavaScript |
+|---|---|---|
+| Starting values | Lines at the top of the class | Inside `constructor()` |
+| `this` | Only when names clash | Every field and method call |
+| Getters and setters | Written by hand, by habit | Also possible, but optional |
+
+**Check yourself:** in `this.temperature = temperature;`, which `temperature` is the AC's field and which is the parameter? What would happen to the AC if you wrote `temperature = temperature;`?
